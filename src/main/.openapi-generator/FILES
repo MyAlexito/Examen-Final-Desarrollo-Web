@@ -1,0 +1,10 @@
+README.md
+java/com/umg/edu/gt/dev/model/Cliente.java
+java/com/umg/edu/gt/dev/model/ClienteInput.java
+java/com/umg/edu/gt/dev/model/Pedido.java
+java/com/umg/edu/gt/dev/model/PedidoInput.java
+java/com/umg/edu/gt/dev/model/Producto.java
+java/com/umg/edu/gt/dev/spec/ApiUtil.java
+java/com/umg/edu/gt/dev/spec/ClientesApi.java
+java/com/umg/edu/gt/dev/spec/PedidosApi.java
+pom.xml
